@@ -1,0 +1,63 @@
+{
+  "maintenance": false,
+  "debugging": true,
+  "camera": false,
+  "notifications": true,
+  "device_name": "Handy von Kind",
+  "owner_info": "Dieses Handy gehört <Name>. Gefunden? Bitte anrufen: <Telefonnummer>",
+  "locate_numbers": [
+    "+4915100000000"
+  ],
+  "vpn": {
+    "package": "com.celzero.bravedns",
+    "lockdown": true
+  },
+  "allowed": [
+    {
+      "package": "com.whatsapp",
+      "label": "WhatsApp",
+      "windows": [
+        {
+          "days": "mo,di,mi,do,fr,sa,so",
+          "from": "07:00",
+          "to": "22:00"
+        }
+      ]
+    },
+    {
+      "package": "com.spotify.music",
+      "label": "Spotify",
+      "windows": [
+        {
+          "days": "mo,di,mi,do,fr,sa,so",
+          "from": "07:00",
+          "to": "22:00"
+        }
+      ]
+    },
+    {
+      "package": "com.android.dialer",
+      "label": "Telefon"
+    },
+    {
+      "package": "com.android.messaging",
+      "label": "SMS"
+    },
+    {
+      "package": "com.android.contacts",
+      "label": "Kontakte"
+    },
+    {
+      "package": "com.android.deskclock",
+      "label": "Wecker"
+    },
+    {
+      "package": "com.android.calculator2",
+      "label": "Rechner"
+    }
+  ],
+  "hidden": [
+    "org.lineageos.jelly",
+    "com.android.htmlviewer"
+  ]
+}
